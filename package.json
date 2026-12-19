@@ -1,0 +1,24 @@
+{
+  "name": "titanic-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render TitanicVideo out/titanic-video.mp4",
+    "still": "remotion still TitanicVideo out/thumbnail.png --frame=60",
+    "audio": "python3 tools/make_audio.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.250",
+    "@remotion/player": "^4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "5.6.3"
+  }
+}
